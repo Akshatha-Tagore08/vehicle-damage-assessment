@@ -1,4 +1,4 @@
-# vehicle-daage-assessment
+# vehicle-damage-assessment
 Deep learning project that detects car damage from images and estimates repair cost for insurance claims.
 # Travel Itinerary Recommender using Deep Q-Learning (HyCAR-DQN)
 
